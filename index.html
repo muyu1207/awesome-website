@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>欢迎来到我的酷炫网站</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cursor"></div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">AwesomeSite</a>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">首页</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">关于</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#services" class="nav-link">服务</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">联系</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="stars"></div>
+            <div class="shooting-stars"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title glitch" data-text="欢迎来到未来">欢迎来到未来</h1>
+            <p class="hero-subtitle typing-text">探索无限可能，创造精彩体验</p>
+            <div class="hero-buttons">
+                <a href="#about" class="btn btn-primary">
+                    <span>了解更多</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#contact" class="btn btn-secondary">
+                    <span>联系我们</span>
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <div class="arrow">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title reveal-text">关于我们</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="fade-in">我们是一群充满激情的创造者，致力于打造令人惊叹的数字体验。</p>
+                    <p class="fade-in">通过创新的设计和尖端的技术，我们将您的愿景转化为现实。</p>
+                </div>
+                <div class="about-features">
+                    <div class="feature-card float-animation">
+                        <div class="feature-icon">🚀</div>
+                        <h3>快速交付</h3>
+                        <p>高效的工作流程确保项目按时完成</p>
+                    </div>
+                    <div class="feature-card float-animation">
+                        <div class="feature-icon">💡</div>
+                        <h3>创新设计</h3>
+                        <p>独特的创意让您的品牌脱颖而出</p>
+                    </div>
+                    <div class="feature-card float-animation">
+                        <div class="feature-icon">🛡️</div>
+                        <h3>安全可靠</h3>
+                        <p>采用最先进的安全技术保护您的数据</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title reveal-text">我们的服务</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon pulse-animation">💻</div>
+                    <h3>网站开发</h3>
+                    <p>响应式网站设计，适配所有设备</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon pulse-animation">📱</div>
+                    <h3>移动应用</h3>
+                    <p>原生和跨平台移动应用开发</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon pulse-animation">🎨</div>
+                    <h3>UI/UX设计</h3>
+                    <p>以用户为中心的界面设计</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon pulse-animation">🤖</div>
+                    <h3>AI解决方案</h3>
+                    <p>人工智能集成与智能化升级</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title reveal-text">联系我们</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>让我们开始对话</h3>
+                    <p>准备好开始您的下一个项目了吗？</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>hello@awesome.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+86 123 4567 8900</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>北京市朝阳区</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <input type="text" placeholder="您的姓名" required>
+                        <input type="email" placeholder="您的邮箱" required>
+                        <textarea placeholder="您的留言" rows="5" required></textarea>
+                        <button type="submit" class="btn btn-primary">
+                            <span>发送消息</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 AwesomeSite. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="#" class="social-link">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="social-link">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/js/all.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
